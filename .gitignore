@@ -1,0 +1,7 @@
+# P&G course data: never commit
+*.xlsx
+*.xls
+data/
+
+# macOS
+.DS_Store
